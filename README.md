@@ -53,6 +53,15 @@ Two-panel PNG:
 - **Top**: full spectrum (log scale) with annotated gamma lines
 - **Bottom**: Pb K-α/β region detail showing measured spectrum, linear continuum baseline, and shaded XRF excess
 
+#### Wall scan (~3 hr, natural radioactivity + Pb XRF from lead paint)
+![Wall spectrum](wall.png)
+
+#### Radium-226 sealed vial (~10 min, high activity)
+![Radium spectrum](radium.png)
+
+#### Pocket carry (~5.5 hr, background + environmental Pb)
+![Pocket spectrum](pocket.png)
+
 ### Terminal
 ```
 === Summary ===
